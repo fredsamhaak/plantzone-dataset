@@ -1,0 +1,11 @@
+plant_id,plant_name_cn,source_image,view_status,main_view_approved,issue,recommended_action
+1,白锦灰龙海芋,data/raw/plant_images/1_白锦灰龙海芋_高宽21*30cm.png,approved_main_view,true,镜头接近正面；盆身和植株正面轮廓清楚；盆口不占主导,可继续作为主视图使用
+2,粉锦大仙女海芋,data/raw/plant_images/2_粉锦大仙女海芋_高宽15*15cm.png,needs_replacement_front_view,false,明显偏俯视；盆口和盆土暴露面积大；不符合统一主视图标准,替换为同植物正面拍摄图；镜头与盆身中上部接近水平
+3,芝士龟背竹,data/raw/plant_images/3_芝士龟背竹_高宽54*78cm.png,approved_main_view,true,镜头接近正面；植株高度和叶片正面展示完整；不属于俯视图,可继续作为主视图使用
+4,夏威夷白锦香蕉,data/raw/plant_images/4_夏威夷白锦香蕉_高宽60*80cm.png,approved_main_view,true,镜头正面；盆身和植株整体轮廓完整；视角统一,可继续作为主视图使用
+5,明脉锦蔓绿绒,data/raw/plant_images/5_明脉锦蔓绿绒_高宽40*40cm.png,approved_main_view,true,镜头以正面展示为主；虽然可见少量盆面但不主导画面,可继续作为主视图使用
+6,猩红玛丽彩叶芋,data/raw/plant_images/6_猩红玛丽彩叶芋_高宽30*40cm.png,needs_replacement_front_view,false,偏俯视明显；叶面和盆口从上方展示；与正面主图风格不一致,替换为同植物正面拍摄图；降低机位并减少盆口暴露
+7,粉锦小仙女海芋,data/raw/plant_images/7_粉锦小仙女海芋_高宽27*33cm.png,borderline_high_angle_review,false,植株正面轮廓较清楚但机位偏高；可见盆口和盆土；为保证统一不建议作为主图,优先替换为更低机位正面图；如资源不足可人工复核后临时使用
+8,爱心气球海芋锦,data/raw/plant_images/8_爱心气球海芋锦_高宽8*13cm.png,needs_replacement_front_view,false,强俯视；盆口占比高且植株被压低展示；不符合主视图标准,替换为同植物正面拍摄图；镜头降低并保留完整盆身
+9,黄锦黄貂鱼海芋,data/raw/plant_images/9_黄锦黄貂鱼海芋_高宽5*30cm.png,needs_replacement_front_view,false,偏俯视；盆口和盆土清楚暴露；叶片主要从上方观察,替换为同植物正面拍摄图；镜头接近盆身高度并展示叶柄正面结构
+10,蝶衣秋海棠锦,data/raw/plant_images/10_蝶衣秋海棠锦_高宽8*28cm.png,borderline_high_angle_review,false,不是纯俯视但机位仍偏高；盆口可见；为统一主图风格建议替换,优先替换为正面略平视图；如资源不足可人工复核后临时使用
